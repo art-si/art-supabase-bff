@@ -1,3 +1,9 @@
+publicHoistPattern:
+  - 'vue'
+  - 'vue-router'
+  - 'element-plus'
+  - 'pinia'
+  - '@vueuse/core'
 # Host-owned approvals, aligned with the reviewed pro toolchain.
 allowBuilds:
   '@parcel/watcher': true
